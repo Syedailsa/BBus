@@ -1,0 +1,68 @@
+{
+  "expo": {
+    "name": "BusTrack Karachi",
+    "slug": "bustrack-karachi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "bustrack",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#E63946"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "pk.bustrack.karachi",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "BusTrack needs your location to broadcast your bus position in real time.",
+        "NSLocationAlwaysUsageDescription": "BusTrack needs your location to broadcast live GPS updates while you drive.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "BusTrack uses your GPS to show commuters where your bus is right now."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundColor": "#E63946"
+      },
+      "package": "pk.bustrack.karachi",
+      "versionCode": 1,
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "INTERNET",
+        "ACCESS_NETWORK_STATE"
+      ]
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "BusTrack needs your location to broadcast live GPS updates for Karachi R-3 buses.",
+          "locationWhenInUsePermission": "BusTrack needs your location to broadcast your bus position.",
+          "locationAlwaysPermission": "Allow BusTrack to track your location while driving so commuters can see your bus."
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#E63946",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 120
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "bustrack-karachi"
+      }
+    }
+  }
+}
